@@ -1,0 +1,2 @@
+# Discource Manjaro Theme Dark
+
