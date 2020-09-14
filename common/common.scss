@@ -86,9 +86,9 @@ body textarea {
 img.avatar {
       filter: drop-shadow(1px 1px 1px black);
   }
-  
+
 .d-header {
-  background-image: url($forum_Banner_15);  
+  background-image: url($forum_Banner_15);
   box-shadow: inset 0px 0px 20px rgba(0, 0, 0, 0.5);
   .d-header-icons .svg-icon, img.avatar {
       filter: drop-shadow(1px 1px 1px black);
@@ -115,7 +115,7 @@ img.avatar {
 }
 
 .menu-panel li a.widget-link .d-icon, .menu-panel li a.categories-link .d-icon, .menu-panel li.heading a.widget-link .d-icon, .menu-panel li.heading a.categories-link .d-icon {
-    color: #44883c;
+    color: #157c68;
 }
 
 tr, .latest-topic-list-item {
@@ -129,9 +129,9 @@ tr, .latest-topic-list-item {
 .badge-notification.new-posts {
     font-weight: 300;
     font-size: 0.8rem;
-    background-color: #26a69a !important;
+    background-color: #ffffff !important;
     border-radius: 2px;
-    color: white !important;
+    color: black !important;
     text-align: center !important;
     padding: 0.21em 0.42em !important;
     display: inline-block !important;
@@ -156,7 +156,7 @@ tr, .latest-topic-list-item {
 }
 
 .alert.alert-info {
-    background-color: #dcedc8;
+    background-color: #7b7878;
 }
 
 .category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
@@ -168,7 +168,7 @@ tr, .latest-topic-list-item {
     padding-top: 140px;
     background-position: top !important;
     background-repeat: no-repeat !important;
-    background-color: #3B3B3B !important;
+    background-color: #212121 !important;
     background-repeat: repeat-x !important;
 }
 
@@ -190,17 +190,17 @@ tr, .latest-topic-list-item {
 
 .user-menu a,
 .select-kit.combo-box.tag-drop .select-kit-row[data-value="all-tags"], .select-kit.combo-box.tag-drop .select-kit-row[data-value="no-tags"] {
-    color: #44883c;
+    color: #176254;
 }
 
 .user-menu .quick-access-panel li:hover, .user-menu .quick-access-panel li:focus {
-    background-color: #3B3B3B;
+    background-color: #2d2d2d;
 }
 
 .user-menu .quick-access-panel li:hover > a,
 .user-menu .quick-access-panel li:focus > a,
 .user-menu .quick-access-panel a:visited {
-    color: #7b7878 !important;
+    color: #77777 !important;
 }
 
 .user-menu .quick-access-panel li {
@@ -221,7 +221,7 @@ tr, .latest-topic-list-item {
         margin-top: 50px;
         filter: drop-shadow(-1px -1px 2px black) brightness(1.02);
     }
-    
+
     .custom-footer .first-box {
         max-width: 20%;
         position: relative;
@@ -232,12 +232,12 @@ tr, .latest-topic-list-item {
         text-align: center;
         padding-top: 36px;
     }
-    
+
     .custom-footer .first-box div {
         color: white !important;
         text-shadow: 0 -0.05em 0.1em rgba(0,0,0,.3);
     }
-    
+
     .custom-footer .first-box:after {
         content: '';
         position: absolute;
@@ -256,10 +256,10 @@ tr, .latest-topic-list-item {
 
 #reply-control {
     .topic-link {
-    color: #44883c;
+    color: #176254;
     }
     .btn-primary {
-        background: #44883c !important;
+        background: #176254 !important;
     }
 }
 
@@ -298,11 +298,11 @@ tr, .latest-topic-list-item {
         left: 10px;
         width: 50%;
         top: 80%;
-        background: #777;
-        box-shadow: 0 15px 10px #777;
+        background: #111;
+        box-shadow: 0 15px 10px #111;
         transform: rotate(-3deg);
     }
-    
+
     .topic-body.clearfix:after {
         transform: rotate(3deg);
         right: 10px;
@@ -311,7 +311,7 @@ tr, .latest-topic-list-item {
 }
 
 .topic-footer-main-buttons .create {
-    background: #44883c !important;
+    background: #176254 !important;
 }
 
 #topic-progress {
@@ -335,7 +335,7 @@ tr, .latest-topic-list-item {
 }
 
 .post-retort__count {
-    color: #292323;
+    color: #2d2d2d;
 }
 
 
@@ -351,7 +351,7 @@ tr, .latest-topic-list-item {
             .secondary-results .search-result-user .user-result .user-titles .username {
                 color: white !important;
             }
-            background:#24282c;
+            background:#212121;
                 input[type="text"]:focus {
                     box-shadow:none;
                 }
@@ -371,28 +371,28 @@ tr, .latest-topic-list-item {
 
 .custom-search-banner-wrap {
     .search-widget li a.widget-link:hover, .search-widget li a.widget-link:focus {
-                background-color: #e0f1de;
+                background-color: #fafafa;
     }
-    
+
     p {
         font-size: 18px;
-        color:#464848;
+        color:#bababa;
     }
-    
+
     h1 {color:#393c3c;}
-    
+
     h1, p {
         color: rgba(0,0,0,0.6);
         text-shadow: 2px 8px 6px rgba(0,0,0,0.2),
                  0px -5px 35px rgba(255,255,255,0.3);
     }
-    
+
     .results {
     margin-top: 18px !important;
     text-align: left;
     margin-left: -84px !important;
     }
-    
+
     .search-menu {
         max-width: 400px;
         display: inline-block !important;
@@ -406,35 +406,35 @@ tr, .latest-topic-list-item {
             text-align: center;
             padding-right: 39px;
     }
-    
+
     .search-icon {
         right: -38px !important;
         height: 45px;
         background: #157c68 !important;
         border-radius: 0px 4px 4px 0px;
         &:hover {
-            background: #157c68 !important;
+            background: #176254 !important;
             color: white !important;
         }
     }
-    
+
     .search-context {
         margin-top: 10px !important;
     }
-    
-    ::placeholder { 
+
+    ::placeholder {
             color: #eaeaea;
         }
-    
+
     .search-input {
         box-shadow: 0px 2px 1px -1px rgba(0,0,0,0.2), 0px 1px 1px 0px rgba(0,0,0,0.14), 0px 1px 3px 0px rgba(0,0,0,0.12) !important;
-        border-color: transparent !important; 
+        border-color: transparent !important;
         width: 400px;
         #search-term {
             padding: 1.5em;
             max-width: 30em;
             border: 0px;
-            background: #24282c;
+            background: #212121;
             border-radius: 4px 0px 0px 4px;
             color: white;
             font-weight: 900;
@@ -466,12 +466,12 @@ svg.fa.d-icon.d-icon-bookmark.svg-icon.svg-node {
 }
 
 nav.post-controls .actions button.bookmark.bookmarked .d-icon {
-    color: #009688;
+    color: #1a9c82;
 }
 
 button.emoji[title=poop],
 button.emoji[title=fu],
-img.emoji[src="https://forum.manjaro.org/images/emoji/emoji_one/poop.png?v=9"], 
+img.emoji[src="https://forum.manjaro.org/images/emoji/emoji_one/poop.png?v=9"],
 img.emoji[src="/images/emoji/emoji_one/poop.png?v=9"],
 img.emoji[src="/images/emoji/emoji_one/fu.png?v=9"] {
     display: none;
