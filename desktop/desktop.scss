@@ -34,7 +34,7 @@
 .topic-list,
 .latest-topic-list {
   @include boxShadow;
-  background-color: lighten($secondary, 10%);
+  background-color: lighten($secondary, 5%);
 }
 
 //underline navigation links
@@ -64,7 +64,7 @@
 //create conversation cards
 .topic-body {
   @include boxShadow;
-  background-color: lighten($secondary, 10%);
+  background-color: lighten($secondary, 5%);
   margin-top: 10px;
   border-radius: 4px;
   padding: 15px 20px 0 20px;
