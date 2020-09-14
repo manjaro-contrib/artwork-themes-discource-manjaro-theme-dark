@@ -54,7 +54,7 @@ body textarea {
   max-width: 808px;
   button {
     margin-left: 1em;
-    background-color: lighten($secondary, 10%);
+    background-color: lighten($secondary, 7%);
   }
 }
 
@@ -161,7 +161,6 @@ tr, .latest-topic-list-item {
 
 .category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
   border-left-width: 5px;
-  background-color: #2d2d2d !important;
 }
 
 .custom-footer {
@@ -372,7 +371,7 @@ tr, .latest-topic-list-item {
 
 .custom-search-banner-wrap {
     .search-widget li a.widget-link:hover, .search-widget li a.widget-link:focus {
-                background-color: #222B2E;
+                background-color: #3b3b3b;
     }
 
     p {
