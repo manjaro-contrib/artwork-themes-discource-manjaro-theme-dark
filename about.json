@@ -15,15 +15,15 @@
   "color_schemes": {
     "Manjaro Material Dark2": {
       "primary": "fafafa",
-      "secondary": "212121",
-      "tertiary": "00796b",
-      "quaternary": "00796b",
+      "secondary": "404040",
+      "tertiary": "1a9c82",
+      "quaternary": "1a9c82",
       "header_background": "000000",
       "header_primary": "ffffff",
       "highlight": "a87137",
       "danger": "e45735",
       "success": "009900",
-      "love": "fa6c8d"
+      "love": "e53935"
     },
     "manjaro Teal/Amber": {
       "primary": "212121",
