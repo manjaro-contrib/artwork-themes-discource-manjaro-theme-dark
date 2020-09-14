@@ -139,7 +139,6 @@ tr, .latest-topic-list-item {
 
 .categories-and-latest div.column.categories, .categories-and-top div.column.categories {
     margin-right: 5px !important;
-    background: lighten($secondary, 5%);
 }
 
 .category-list tbody .category {
@@ -162,7 +161,6 @@ tr, .latest-topic-list-item {
 
 .category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
   border-left-width: 5px;
-  background: lighten($secondary, 5%);
 }
 
 .custom-footer {
