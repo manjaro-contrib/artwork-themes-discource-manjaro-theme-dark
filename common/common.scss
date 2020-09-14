@@ -115,7 +115,7 @@ img.avatar {
 }
 
 .menu-panel li a.widget-link .d-icon, .menu-panel li a.categories-link .d-icon, .menu-panel li.heading a.widget-link .d-icon, .menu-panel li.heading a.categories-link .d-icon {
-    color: #157c68;
+    color: #1b9f85;
 }
 
 tr, .latest-topic-list-item {
@@ -129,9 +129,9 @@ tr, .latest-topic-list-item {
 .badge-notification.new-posts {
     font-weight: 300;
     font-size: 0.8rem;
-    background-color: #ffffff !important;
+    background-color: #157c68 !important;
     border-radius: 2px;
-    color: black !important;
+    color: white !important;
     text-align: center !important;
     padding: 0.21em 0.42em !important;
     display: inline-block !important;
@@ -156,7 +156,7 @@ tr, .latest-topic-list-item {
 }
 
 .alert.alert-info {
-    background-color: #7b7878;
+    background-color: #6b9b89;
 }
 
 .category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
@@ -168,7 +168,7 @@ tr, .latest-topic-list-item {
     padding-top: 140px;
     background-position: top !important;
     background-repeat: no-repeat !important;
-    background-color: #212121 !important;
+    background-color: #1c1c1c !important;
     background-repeat: repeat-x !important;
 }
 
@@ -190,7 +190,7 @@ tr, .latest-topic-list-item {
 
 .user-menu a,
 .select-kit.combo-box.tag-drop .select-kit-row[data-value="all-tags"], .select-kit.combo-box.tag-drop .select-kit-row[data-value="no-tags"] {
-    color: #176254;
+    color: #404040;
 }
 
 .user-menu .quick-access-panel li:hover, .user-menu .quick-access-panel li:focus {
@@ -209,7 +209,7 @@ tr, .latest-topic-list-item {
 
 .select-kit .select-kit-row.is-highlighted,
 .select-kit .select-kit-row.is-selected {
-    background: #115346 !important;
+    background: #1b9f85 !important;
 }
 
 /*
@@ -298,8 +298,8 @@ tr, .latest-topic-list-item {
         left: 10px;
         width: 50%;
         top: 80%;
-        background: #111;
-        box-shadow: 0 15px 10px #111;
+        background: #000;
+        box-shadow: 0 15px 10px #000;
         transform: rotate(-3deg);
     }
 
@@ -311,7 +311,7 @@ tr, .latest-topic-list-item {
 }
 
 .topic-footer-main-buttons .create {
-    background: #176254 !important;
+    background: #157c68 !important;
 }
 
 #topic-progress {
@@ -434,7 +434,7 @@ tr, .latest-topic-list-item {
             padding: 1.5em;
             max-width: 30em;
             border: 0px;
-            background: #212121;
+            background: #1c1c1c;
             border-radius: 4px 0px 0px 4px;
             color: white;
             font-weight: 900;
