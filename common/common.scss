@@ -129,7 +129,7 @@ tr, .latest-topic-list-item {
 .badge-notification.new-posts {
     font-weight: 300;
     font-size: 0.8rem;
-    background-color: #e53935 !important;
+    background-color: #1a9c82 !important;
     border-radius: 2px;
     color: white !important;
     text-align: center !important;
@@ -317,11 +317,11 @@ tr, .latest-topic-list-item {
 #topic-progress {
     border: 0;
     .bg {
-        border-right: 1px solid #e3f2fd;
-        background-color: #e3f2fd;
+        border-right: 1px solid #212121;
+        background-color: #373737;
     }
     .nums {
-        color: #0d47a1;
+        color: #157c68;
     }
 }
 
