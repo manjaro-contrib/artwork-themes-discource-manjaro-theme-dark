@@ -476,3 +476,8 @@ img.emoji[src="/images/emoji/emoji_one/poop.png?v=9"],
 img.emoji[src="/images/emoji/emoji_one/fu.png?v=9"] {
     display: none;
 }
+
+// Disable animation background-fade-highlight
+.highlighted {
+    animation: none !important;
+}
