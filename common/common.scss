@@ -388,9 +388,9 @@ tr, .latest-topic-list-item {
     h1 {color: $primary;}
 
     h1, p {
-        color: rgba(255,255,255,0.6);
-        text-shadow: 2px 8px 6px rgba(0,0,0,0.4),
-                 0px -5px 35px ; rgba(0,0,0,0.6)
+        color: rgba(255,255,255,0.3);
+        text-shadow: 2px 8px 6px rgba(0,0,0,0.6),
+                 0px -5px 35px rgba(0,0,0,0.6);
     }
 
     .results {
