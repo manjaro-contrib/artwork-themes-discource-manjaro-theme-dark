@@ -145,18 +145,6 @@ tr, .latest-topic-list-item {
     border-left: 5px groove;
 }
 
-//material list buttons
-.list-controls .combo-box .combo-box-header {
-    background-color: lighten($secondary, 5%);
-    color: var(--primary);
-    font-size: 1em;
-    transition: none;
-    border-radius: 4px;
-    border: none;
-    box-sizing: border-box;
-    box-shadow: none;
-}
-
 //old code for list buttons
 /*
 .list-controls .combo-box .combo-box-header {
