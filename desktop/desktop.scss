@@ -34,7 +34,8 @@
 .topic-list,
 .latest-topic-list {
   @include boxShadow;
-  background-color: lighten($secondary, 5%);
+  //background-color: lighten($secondary, 5%);
+  background-color: var(--material-lighter-secondary);
 }
 
 //underline navigation links
