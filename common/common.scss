@@ -337,12 +337,11 @@ tr, .latest-topic-list-item {
 }
 
 .post-retort {
-    border:0;
-    background:transparent;
+  background: none;
+  border: none;
 }
-
-.post-retort__count {
-    color: lighten($secondary, 10%);
+   .post-retort__count {
+    color: var(--secondary-low-mid);
 }
 
 
