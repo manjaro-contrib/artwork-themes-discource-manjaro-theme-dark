@@ -147,7 +147,7 @@ tr, .latest-topic-list-item {
 
 //material list buttons
 .list-controls .combo-box .combo-box-header {
-  display: block;
+  display: flex;
   background: var(--primary-low);
   color: var(--primary);
   border: 1px solid var(--primary-low);
