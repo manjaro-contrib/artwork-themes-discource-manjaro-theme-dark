@@ -147,13 +147,13 @@ tr, .latest-topic-list-item {
 
 //material list buttons
 .list-controls .combo-box .combo-box-header {
-    display: flex;
     background: var(--secondary);
     color: var(--primary);
     font-size: 1em;
     transition: none;
     border-radius: 4px;
     @include boxShadow;
+    box-shadow: none;
 }
 
 //old code for list buttons
