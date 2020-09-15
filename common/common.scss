@@ -150,9 +150,8 @@ tr, .latest-topic-list-item {
     background: var(--secondary);
     color: var(--primary);
     font-size: 1em;
-    transition: none;
-    border-radius: 4px;
-    border: none;
+    padding: 22px 15px 22px 5px !important;
+    @include boxShadow;
 }
 
 //old code for list buttons
