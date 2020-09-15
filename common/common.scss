@@ -342,7 +342,7 @@ tr, .latest-topic-list-item {
 }
 
 .post-retort__count {
-    color: #2d2d2d;
+    color: lighten($secondary, 10%);
 }
 
 
