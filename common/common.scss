@@ -382,10 +382,10 @@ tr, .latest-topic-list-item {
 
     p {
         font-size: 18px;
-        color:#bababa;
+        color: $primary;
     }
 
-    h1 {color:#393c3c;}
+    h1 {color: $primary;}
 
     h1, p {
         color: rgba(0,0,0,0.6);
