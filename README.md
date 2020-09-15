@@ -1,2 +1,2 @@
-# Discource Manjaro Theme Dark
+# Discourse Manjaro Theme Dark
 
