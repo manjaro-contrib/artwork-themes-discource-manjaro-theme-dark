@@ -487,3 +487,15 @@ img.emoji[src="/images/emoji/emoji_one/fu.png?v=9"] {
 .highlighted {
     animation: none !important;
 }
+
+// improved inxi display
+.hljs-section {
+    display: inline-block;
+    padding-top: 1em;
+    font-weight: bold;
+}
+
+// better delimitation of text
+details {
+    padding: 0.7em;
+}
