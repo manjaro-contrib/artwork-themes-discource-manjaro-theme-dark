@@ -156,7 +156,7 @@ tr, .latest-topic-list-item {
 }
 
 .alert.alert-info {
-    background-color: #2d2d2d;
+    background-color: lighten($secondary, 15%);
 }
 
 .category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
@@ -200,7 +200,7 @@ tr, .latest-topic-list-item {
 .user-menu .quick-access-panel li:hover > a,
 .user-menu .quick-access-panel li:focus > a,
 .user-menu .quick-access-panel a:visited {
-    color: #777777 !important;
+    color: #878787 !important;
 }
 
 .user-menu .quick-access-panel li {
@@ -283,7 +283,7 @@ tr, .latest-topic-list-item {
 }
 
 .list-controls .combo-box .combo-box-header,
-.select-kit .select-kit.single-select.is-expanded .select-kit-header {
+.select-kit.single-select.is-expanded .select-kit-header {
     //border: 1px solid #e9e9e9;
     display: flex;
     margin: 1px 2px;
