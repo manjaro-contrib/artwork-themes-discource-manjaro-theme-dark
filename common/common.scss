@@ -175,6 +175,7 @@ tr, .latest-topic-list-item {
 
 .category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
   border-left-width: 5px;
+  @include boxShadow;
 }
 
 .custom-footer {
