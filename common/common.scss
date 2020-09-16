@@ -507,3 +507,7 @@ details {
 input[type="text"] {
   background-color: darken($secondary, 2%);
 }
+
+#reply-control .reply-area {
+  background-color: lighten($secondary, 5%);
+}
