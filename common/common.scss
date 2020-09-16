@@ -527,3 +527,8 @@ input[type="text"] {
   box-sizing: border-box;
   @include boxShadow;
 }
+
+p>code, li>code, pre>code {
+    color: var(--primary-very-high);
+    background: darken($secondary, 2%);
+}
