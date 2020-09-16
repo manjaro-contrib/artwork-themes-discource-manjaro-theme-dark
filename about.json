@@ -8,15 +8,14 @@
   "minimum_discourse_version": null,
   "maximum_discourse_version": null,
   "assets": {
-    "penguin_m3_s": "assets/penguin_m3_s.png",
-    "forum_footer_w3_dark": "assets/forum_footer_w3_dark.png",
-    "forum_Banner_15": "assets/forum_Banner_15.png"
+    "forum_footer_w3_dark": "assets/forum_Footer.svg",
+    "forum_Banner_15": "assets/forum_Banner.svg"
   },
   "color_schemes": {
     "Manjaro Material Dark2": {
       "primary": "fafafa",
       "secondary": "212121",
-      "tertiary": "1a9c82",
+      "tertiary": "11cba3",
       "quaternary": "1a9c82",
       "header_background": "000000",
       "header_primary": "ffffff",
