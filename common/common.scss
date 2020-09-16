@@ -1,4 +1,9 @@
 //use Roboto font
+
+//TODO create vars for same code in white/black theme
+$text_color: white; // TODOreplace all write
+$bg_color: #000;
+
 html {
   font-family: "Roboto", sans-serif;
   font-weight: 400;
@@ -13,6 +18,7 @@ body textarea {
 
 @mixin boxShadow {
   // Matched from https://material.io/components/cards/
+  //TODO use always sas function rgba(colorVar, alpha)
   box-shadow: 0px 2px 1px -1px rgba(0, 0, 0, 0.2),
     0px 1px 1px 0px rgba(0, 0, 0, 0.14), 0px 1px 3px 0px rgba(0, 0, 0, 0.12);
 }
@@ -79,7 +85,7 @@ body textarea {
 
 .d-header-icons .d-icon,
 .extra-info-wrapper .topic-header-extra .discourse-tags .discourse-tag {
-      color: white !important;
+      color: $text_color !important;
 }
 
 
@@ -105,7 +111,7 @@ img.avatar {
 }
 
 .extra-info-wrapper * {
-    color: white;
+    color: $text_color;
     text-shadow: 1px 2px 1px black;
     font-weight: bold;
 }
@@ -131,7 +137,7 @@ tr, .latest-topic-list-item {
     font-size: 0.8rem;
     background-color: $color_badge_notification_new_posts !important;
     border-radius: 2px;
-    color: white !important;
+    color: $text_color !important;
     text-align: center !important;
     padding: 0.21em 0.42em !important;
     display: inline-block !important;
@@ -234,7 +240,7 @@ tr, .latest-topic-list-item {
     }
 
     .custom-footer .first-box div {
-        color: white !important;
+        color: $text_color !important;
         text-shadow: 0 -0.05em 0.1em rgba(0,0,0,.3);
     }
 
@@ -267,9 +273,9 @@ tr, .latest-topic-list-item {
 .menu-panel li a.widget-link:hover {
     background: #0d5f4f !important;
     background-color: rgba(13,95,79,.8) !important;
-    color: white !important;
+    color: $text_color !important;
     .svg-icon {
-        color: white !important;
+        color: $text_color !important;
     }
 }
 
@@ -362,7 +368,7 @@ tr, .latest-topic-list-item {
             .drop-down {
                 .secondary-results .search-result-user .user-result .user-titles .name,
             .secondary-results .search-result-user .user-result .user-titles .username {
-                color: white !important;
+                color: $text_color !important;
             }
             background:#212121;
                 input[type="text"]:focus {
@@ -375,7 +381,7 @@ tr, .latest-topic-list-item {
                 .search-result-topic .search-link .blurb,
                 .search-result-topic .search-link .category-name,
                 .search-result-topic .search-link .discourse-tag {
-                    color: white;
+                    color: $text_color;
                 }
         }
     }
@@ -410,7 +416,7 @@ tr, .latest-topic-list-item {
         max-width: 400px;
         display: inline-block !important;
         .svg-icon {
-            color: white !important;
+            color: $text_color !important;
         }
     }
 
@@ -427,7 +433,7 @@ tr, .latest-topic-list-item {
         border-radius: 0px 4px 4px 0px;
         &:hover {
             background: #176254 !important;
-            color: white !important;
+            color: $text_color !important;
         }
     }
 
@@ -449,7 +455,7 @@ tr, .latest-topic-list-item {
             border: 0px;
             background: #1c1c1c;
             border-radius: 4px 0px 0px 4px;
-            color: white;
+            color: $text_color;
             font-weight: 900;
             &:focus {
                 box-shadow: none;
