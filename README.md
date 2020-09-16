@@ -1,2 +1,2 @@
-# Discourse Manjaro Theme Dark
+# Discourse Manjaro Common Component
 

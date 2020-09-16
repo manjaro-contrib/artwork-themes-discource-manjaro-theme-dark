@@ -1,19 +1,2 @@
-#L114     color: $color_link;
-color_menu_link:
-  default: "#64b5f6"
-#L118     color: $color_li_a;
-color_li_a:
-  default: "#1b9f85"
-#L132 background-color: $color_badge_notification_new_posts !important;
-color_badge_notification_new_posts:
-  default: "#1a9c82"
-color_bg_custom_footer:
-  default: "#171717"
-color_select_kit:
-  default: "#11cba3"
-color_bg_user_menu:
-  default: "#2d2d2d"
-color_user_menu_a:
-  default: "#c1c1c1"
-color_bg_select_kit:
-  default: "#115346"
+title_test:
+  default: "Manjaro"
