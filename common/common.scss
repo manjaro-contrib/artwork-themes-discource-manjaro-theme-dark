@@ -111,11 +111,11 @@ img.avatar {
 }
 
 .menu-links-header .svg-icon {
-    color: #64b5f6;
+    color: $color_menu_link;
 }
 
 .menu-panel li a.widget-link .d-icon, .menu-panel li a.categories-link .d-icon, .menu-panel li.heading a.widget-link .d-icon, .menu-panel li.heading a.categories-link .d-icon {
-    color: #1b9f85;
+    color: $color_li_a;
 }
 
 tr, .latest-topic-list-item {
@@ -129,7 +129,7 @@ tr, .latest-topic-list-item {
 .badge-notification.new-posts {
     font-weight: 300;
     font-size: 0.8rem;
-    background-color: #1a9c82 !important;
+    background-color: $color_badge_notification_new_posts !important;
     border-radius: 2px;
     color: white !important;
     text-align: center !important;
@@ -168,7 +168,7 @@ tr, .latest-topic-list-item {
     padding-top: 140px;
     background-position: top !important;
     background-repeat: no-repeat !important;
-    background-color: #171717 !important;
+    background-color: $color_bg_custom_footer !important;
     background-repeat: repeat-x !important;
 }
 
@@ -190,26 +190,26 @@ tr, .latest-topic-list-item {
 
 .user-menu a,
 .select-kit.combo-box.tag-drop .select-kit-row[data-value="all-tags"], .select-kit.combo-box.tag-drop .select-kit-row[data-value="no-tags"] {
-    color: #11cba3;
+    color: $color_select_kit;
 }
 
 .user-menu .quick-access-panel li:hover, .user-menu .quick-access-panel li:focus {
-    background-color: #2d2d2d
+    background-color: $color_bg_user_menu;
 }
 
 .user-menu .quick-access-panel li:hover > a,
 .user-menu .quick-access-panel li:focus > a,
 .user-menu .quick-access-panel a:visited {
-    color: #c1c1c1 !important;
+    color: $color_user_menu_a !important;
 }
 
 .user-menu .quick-access-panel li {
-    background-color: #115346;
+    background-color:$color_bg_select_kit;
 }
 
 .select-kit .select-kit-row.is-highlighted,
 .select-kit .select-kit-row.is-selected {
-    background: #115346 !important;
+    background: $color_bg_select_kit !important;
 }
 
 /*
