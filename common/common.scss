@@ -512,7 +512,7 @@ input[type="text"] {
   background-color: lighten($secondary, 5%);
 }
 
-#reply-control .save-or-cancel button {
+#reply-control .save-or-cancel .cancel {
   border-radius: 4px;
   @include boxShadow;
   &.save-or-cancel {
