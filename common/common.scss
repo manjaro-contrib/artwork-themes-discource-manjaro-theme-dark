@@ -294,6 +294,7 @@ tr, .latest-topic-list-item {
     border: none;
     box-sizing: border-box;
     background: var(--primary-low);
+    @include boxShadow;
 }
 
 .topic-post {
@@ -514,6 +515,13 @@ input[type="text"] {
 
 #reply-control .save-or-cancel .cancel {
   border-radius: 4px;
+  display: flex;
+  margin: 1px 2px;
+  padding: 6px 12px;
+  min-height: 30px;
+  border: none;
+  box-sizing: border-box;
+  background: var(--primary-low);
   @include boxShadow;
   &.save-or-cancel {
     box-shadow: none;
