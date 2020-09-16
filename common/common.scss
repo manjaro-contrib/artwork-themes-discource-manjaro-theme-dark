@@ -510,7 +510,7 @@ input[type="text"] {
 }
 
 #reply-control .reply-area {
-  background-color: lighten($secondary, 5%);
+  background-color: lighten($secondary, 2%);
 }
 
 #reply-control .save-or-cancel .cancel {
@@ -525,5 +525,6 @@ input[type="text"] {
   @include boxShadow;
   &.save-or-cancel {
     box-shadow: none;
+    background: none;
   }
 }
