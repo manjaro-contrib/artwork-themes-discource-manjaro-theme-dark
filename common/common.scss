@@ -1,20 +1,7 @@
-//use Roboto font
 
 //TODO create vars for same code in white/black theme
 $text_color: white; // TODOreplace all write
 $bg_color: #000;
-
-html {
-  font-family: "Roboto", sans-serif;
-  font-weight: 400;
-}
-
-body input,
-body button,
-body select,
-body textarea {
-  font-family: "Roboto", Helvetica, Arial, sans-serif;
-}
 
 @mixin boxShadow {
   // Matched from https://material.io/components/cards/
