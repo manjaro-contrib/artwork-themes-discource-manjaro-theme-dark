@@ -141,12 +141,19 @@ tr, .latest-topic-list-item {
 }
 
 .custom-footer {
-    background-image: url($forum_footer_w3_dark) !important;
-    padding-top: 140px;
-    background-position: top !important;
-    background-repeat: no-repeat !important;
-    background-color: $color_bg_custom_footer !important;
-    background-repeat: repeat-x !important;
+    position: relative;
+    padding-top: 200px;
+    background-clip: content-box;
+    background-color: $color_bg_custom_footer;
+
+    &:hover {
+        width: 100%;
+        height: 200px;
+        display: block;
+        background-image: url($forum_footer_w3_dark) transparent repeat-x top left;
+        position: absolute;
+        left: 0; top: 0;
+    }
 }
 
 .d-header {
