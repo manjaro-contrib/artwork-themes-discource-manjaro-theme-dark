@@ -231,10 +231,10 @@ tr, .latest-topic-list-item {
 
 #reply-control {
     .topic-link {
-    color: $color_bg_;
+    color: $color_bg_reply_control;
     }
     .btn-primary {
-        background: $color_bg_ !important;
+        background: $color_bg_reply_control !important;
     }
 }
 
