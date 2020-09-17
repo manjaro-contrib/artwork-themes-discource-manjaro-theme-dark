@@ -11,3 +11,104 @@ body textarea {
   font-family: "Roboto", Helvetica, Arial, sans-serif;
 }
 
+.read-state {
+  right: 1em;
+}
+
+.gap {
+  margin-top: 1em;
+}
+
+.categories-and-latest div.column.categories, .categories-and-top div.column.categories {
+  margin-right: 5px !important;
+}
+
+.category-boxes .category-box, .category-boxes-with-topics .category-box, .category-list tbody .category {
+  border-left-width: 5px;
+}
+
+@keyframes animatedBackground {
+  from { background-position: 0 0; }
+  to { background-position: -100% 0; }
+}
+
+.container.list-container #list-area {
+  margin-bottom: 0;
+}
+
+.menu-panel {
+  .search-input {
+    padding: 0.5em 0.5em;
+  }
+  input[type="text"] {
+    height:42px;
+  }
+}
+
+.custom-search-banner-wrap {
+  p {
+    font-size: 18px;
+  }
+  .results {
+    margin-top: 18px !important;
+    text-align: left;
+    margin-left: -84px !important;
+  }
+  .search-menu {
+    max-width: 400px;
+    display: inline-block !important;
+  }
+  .search-widget {
+    margin: 0 auto;
+    text-align: center;
+    padding-right: 39px;
+  }
+  .search-icon {
+    right: -38px !important;
+    height: 45px;
+  }
+  .search-context {
+    margin-top: 10px !important;
+  }
+  .search-input {
+    width: 400px;
+    #search-term {
+      padding: 1.5em;
+      max-width: 30em;
+      border: 0px;
+        font-weight: 900;
+    }
+  }
+}
+
+@media only screen and (max-width: 720px) {
+    .custom-search-banner-wrap {
+      display: none;
+    }
+}
+  
+@media only screen and (min-width: 721px) {
+    .display-search-banner .search-dropdown {
+      display: none;
+    }
+}
+
+button.emoji[title=poop],
+button.emoji[title=fu],
+img.emoji[src="https://forum.manjaro.org/images/emoji/emoji_one/poop.png?v=9"],
+img.emoji[src="/images/emoji/emoji_one/poop.png?v=9"],
+img.emoji[src="/images/emoji/emoji_one/fu.png?v=9"] {
+    display: none;
+}
+
+// improved inxi display
+.hljs-section {
+    display: inline-block;
+    padding-top: 1em;
+    font-weight: bold;
+}
+
+// better delimitation of text
+details {
+    padding: 0.7em;
+}
