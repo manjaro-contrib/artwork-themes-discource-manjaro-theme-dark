@@ -18,13 +18,13 @@ color_li_a:
   default: "#1b9f85"
 color_badge_notification_new_posts:
   default: "#1a9c82"
-color_bg_custom_footer:
+color_bg_custom_footer:         lighten( black, 9%)
   default: "#171717"
-color_select_kit:
+color_select_kit:               $tertiary
   default: "#11cba3"
-color_bg_user_menu:
+color_bg_user_menu:             lighten( black, 18%)
   default: "#2d2d2d"
-color_user_menu_a:
+color_user_menu_a:              darken( white, 24%)
   default: "#c1c1c1"
 color_bg_select_kit:
   default: "#115346"
@@ -32,27 +32,27 @@ color_bg_reply_control:
   default: "#1b9f85"
 color_menu_links_a:
   default: "#0d5f4f"
-color_topic_stats:
+color_topic_stats:              $highlight
   default: "#a87137"
 color_bg_topic_footer_main_buttons:
   default: "#157c68"
-color_border_topic_progress:
-  default: "#212121"
-color_bg_topic_progress:
-  default: "#373737"
-color_border_deditor_textarea_wrapper:
-  default: "#909090"
-color_bg_post_retort:
-  default: "#212121"
-color_search_widget:
-  default: "#3b3b3b"
 color_bg_search_icon:
   default: "#157c68"
+color_border_topic_progress:            lighten( black, 13%)
+  default: "#212121"
+color_bg_post_retort:                   lighten( black, 13%)
+  default: "#212121"
+color_bg_topic_progress:                lighten( black, 22%)
+  default: "#373737"
+color_border_deditor_textarea_wrapper:              darken( white, 43%)
+  default: "#909090"
+color_search_widget:                    lighten( black, 23%)
+  default: "#3b3b3b"
 color_bg_search_icon_hover:
   default: "#176254"
-color_placeholder:
+color_placeholder:                      darken( black, 8%)
   default: "#eaeaea"
-color_bg_search_term:
+color_bg_search_term:                    lighten( black, 11%)
   default: "#1c1c1c"
 color_dicon_flag:
   default: "#e53935"
