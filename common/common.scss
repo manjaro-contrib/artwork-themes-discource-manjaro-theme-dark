@@ -3,6 +3,66 @@
 $text_color: white; // TODOreplace all write
 $bg_color: #000;
 
+// TODO use fonctions for set colors !!!!
+/*
+doc:
+    zeal: file:///home/patrick/.local/share/Zeal/Zeal/docsets/Less.docset/Contents/Resources/Documents/lesscss.org/functions/index.html#//dash_ref_207/Function/color/0
+    https://w3schools.unlockfuture.com/sass/sass_functions_color.html
+helpers:
+    http://scg.ar-ch.org/
+    https://sassme.jim-nielsen.com/
+
+color_menu_link:
+  default: "#64b5f6"
+color_li_a:
+  default: "#1b9f85"
+color_badge_notification_new_posts:
+  default: "#1a9c82"
+color_bg_custom_footer:
+  default: "#171717"
+color_select_kit:
+  default: "#11cba3"
+color_bg_user_menu:
+  default: "#2d2d2d"
+color_user_menu_a:
+  default: "#c1c1c1"
+color_bg_select_kit:
+  default: "#115346"
+color_bg_reply_control:
+  default: "#1b9f85"
+color_menu_links_a:
+  default: "#0d5f4f"
+color_topic_stats:
+  default: "#a87137"
+color_bg_topic_footer_main_buttons:
+  default: "#157c68"
+color_border_topic_progress:
+  default: "#212121"
+color_bg_topic_progress:
+  default: "#373737"
+color_border_deditor_textarea_wrapper:
+  default: "#909090"
+color_bg_post_retort:
+  default: "#212121"
+color_search_widget:
+  default: "#3b3b3b"
+color_bg_search_icon:
+  default: "#157c68"
+color_bg_search_icon_hover:
+  default: "#176254"
+color_placeholder:
+  default: "#eaeaea"
+color_bg_search_term:
+  default: "#1c1c1c"
+color_dicon_flag:
+  default: "#e53935"
+color_dicon_bookmark:
+  default: "#ffab00"
+color_bookmark_bookmarked:
+  default: "#1a9c82"
+*/
+
+
 @mixin boxShadow {
   // Matched from https://material.io/components/cards/
   //TODO use always sas function rgba(colorVar, alpha)
