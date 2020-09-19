@@ -200,7 +200,7 @@ tr, .latest-topic-list-item {
   border-left-width: 5px;
 }
 
-#footer {
+#footerbg {
     //.above-footer-outlet .city {
     // not found this element ???
     height: 200px;
@@ -208,13 +208,13 @@ tr, .latest-topic-list-item {
     overflow: hidden;
 
     svg {
-        width:100%; height:100% !important;
-        path.p2 { 
+        width:100%; height:200px !important;
+        path.p2 {
             fill: $color_bg_custom_footer !important;
         }
     }
 }
-#path2162 { fill: $color_bg_custom_footer !important; }
+//#path2162 { fill: $color_bg_custom_footer !important; }
 
 .custom-footer {
     position: relative;
