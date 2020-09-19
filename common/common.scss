@@ -200,14 +200,19 @@ tr, .latest-topic-list-item {
   border-left-width: 5px;
 }
 
-#footerbg {
+.above-footer-outlet .city {
     height: 200px;
     width: 100%;
     overflow: hidden;
 
-    svg { width:100%; height:100% }
-    path.p2 { fill: $color_bg_custom_footer; }
+    svg {
+        width:100%; height:100% ;
+        path.p2 { 
+            fill: $color_bg_custom_footer !important;
+        }
+    }
 }
+#path2162 { fill: $color_bg_custom_footer !important; }
 
 .custom-footer {
     position: relative;
