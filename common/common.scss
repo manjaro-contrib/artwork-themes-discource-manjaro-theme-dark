@@ -200,6 +200,15 @@ tr, .latest-topic-list-item {
   border-left-width: 5px;
 }
 
+#footerbg {
+    height: 200px;
+    width: 100%;
+    overflow: hidden;
+
+    svg { width:100%; height:100% }
+    path.p2 { fill: $color_bg_custom_footer; }
+}
+
 .custom-footer {
     position: relative;
     padding-top: 200px;
@@ -214,6 +223,7 @@ tr, .latest-topic-list-item {
         position: absolute;
         left: 0; top: 0;
         content: "";
+        display: none;
     }
 }
 

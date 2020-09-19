@@ -1,11 +1,13 @@
+color_bg_custom_footer:
+  default: "#171717"
+  description:
+    en: footer background color
 color_menu_link:
   default: "#64b5f6"
 color_li_a:
   default: "#1b9f85"
 color_badge_notification_new_posts:
   default: "#1a9c82"
-color_bg_custom_footer:
-  default: "#171717"
 color_select_kit:
   default: "#11cba3"
 color_bg_user_menu:
