@@ -211,8 +211,8 @@ tr, .latest-topic-list-item {
 
 .user-menu .quick-access-panel li:hover > a,
 .user-menu .quick-access-panel li:focus > a,
-.user-menu .quick-access-panel a:visited {
-    color: #c1c1c1 !important;
+.user-menu.revamped .quick-access-panel li:hover {
+    background-color: transparent;
 }
 
 .user-menu .quick-access-panel li {
@@ -469,6 +469,10 @@ tr, .latest-topic-list-item {
                 box-shadow: none;
             }
         }
+        .searching {
+            right: 5px;
+            top: 13px;
+          }
     }
 }
 
